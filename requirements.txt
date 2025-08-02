@@ -1,0 +1,8 @@
+# Core dependencies
+mediapipe>=0.10.0
+opencv-python>=4.5.0
+numpy>=1.21.0
+
+# Optional dependencies for enhanced functionality
+Pillow>=8.0.0
+matplotlib>=3.3.0
